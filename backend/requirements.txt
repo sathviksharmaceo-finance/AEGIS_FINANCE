@@ -1,0 +1,27 @@
+# AEGIS Backend Dependencies
+# Install line by line: pip install <package>
+
+# === WEB FRAMEWORK ===
+fastapi
+uvicorn
+
+# === DATA & MATH ===
+pandas
+numpy
+numpy-financial
+yfinance
+
+# === AI BRAIN ===
+google-genai
+
+# === SECURITY & AUTH ===
+python-dotenv
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+
+# === UTILITIES ===
+pydantic
+slowapi
+httpx
+duckduckgo-search
